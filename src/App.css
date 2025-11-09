@@ -1,0 +1,4 @@
+*:focus {
+  border: 2px solid black; /* Sets a 2px solid black border */
+  outline: none; /* Removes the default browser outline */
+}
